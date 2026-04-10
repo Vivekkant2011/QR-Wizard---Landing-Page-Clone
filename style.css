@@ -1,0 +1,249 @@
+
+/* ==================================== */
+/* GLOBAL STYLES & VARIABLES */
+/* ==================================== */
+:root {
+    /* Image Colors */
+    --primary-purple: #7f00ff;     /* Base Purple for Dark Text */
+    --cta-purple: #9d50ff;         /* Light Purple for Main Button & Icons */
+    --bg-light-purple: #f8f5ff;    /* Subtle background for Hero */
+    --text-dark: #2c3e50;
+    --text-muted: #555;
+    --bg-very-light: #fefefe;      /* Very light background for pricing/dashboard */
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+    background-color: white;
+}
+.section-heading-purple {
+    font-weight: 800;
+    color: var(--primary-purple);
+}
+.section-heading-dark {
+    font-weight: 800;
+    color: var(--text-dark);
+}
+
+/* ==================================== */
+/* HEADER & HERO SECTION (from previous response) */
+/* ==================================== */
+.navbar-brand { font-weight: 800; font-size: 1.5rem; color: var(--text-dark) !important; }
+.nav-link { font-weight: 500; color: var(--text-dark) !important; margin-right: 20px; }
+.btn-login { border: none; color: var(--text-dark); font-weight: 600; padding: 8px 20px; }
+.btn-signup { background-color: var(--cta-purple); color: white; font-weight: 600; border: none; padding: 8px 20px; box-shadow: 0 4px 10px rgba(157, 80, 255, 0.3); }
+
+.hero-section { background-color: var(--bg-light-purple); padding: 100px 0; border-bottom-right-radius: 40px; border-bottom-left-radius: 40px; }
+.hero-section h1 { font-size: 3.2rem; font-weight: 800; color: var(--primary-purple); line-height: 1.2; margin-bottom: 20px; }
+.hero-section p { font-size: 1.1rem; color: #555; margin-bottom: 40px; }
+
+.btn-cta-main { background-color: var(--cta-purple); border-color: var(--cta-purple); color: white; padding: 12px 25px; font-size: 1rem; font-weight: 600; box-shadow: 0 4px 10px rgba(157, 80, 255, 0.3); }
+.btn-cta-secondary { color: var(--text-dark); border: 2px solid #ccc; background-color: white; padding: 12px 25px; font-size: 1rem; font-weight: 600; margin-left: 10px; }
+
+.feature-card-wrapper { padding: 20px 0; }
+.feature-card { background-color: white; border: none; border-radius: 15px; padding: 25px; margin-bottom: 20px; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08); transition: all 0.3s; }
+.feature-card i { font-size: 1.8rem; color: var(--cta-purple); margin-right: 15px; }
+
+/* Trust Bar */
+.user-icon { width: 28px; height: 28px; border-radius: 50%; border: 2px solid white; margin-left: -10px; object-fit: cover; }
+.user-icon:first-child { margin-left: 0; }
+.trust-text { color: #777; font-weight: 600; margin-left: 15px; }
+
+/* Detailed Features Section */
+.section-features { padding: 80px 0; }
+.feature-item-card { background-color: white; border: 1px solid #f0f0f0; border-radius: 15px; padding: 25px; height: 100%; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03); transition: all 0.3s; }
+.feature-item-card:hover { box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08); }
+.feature-item-card i { font-size: 2rem; color: var(--cta-purple); margin-bottom: 15px; }
+
+
+/* ==================================== */
+/* NEW SECTION 1: ANALYTICS STATS */
+/* ==================================== */
+.stats-section {
+    padding: 80px 0;
+    background-color: var(--bg-very-light); /* Subtle off-white background */
+}
+.stat-card {
+    background-color: white;
+    border: 1px solid #f0f0f0;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    height: 100%;
+    transition: transform 0.3s;
+}
+.stat-card i {
+    font-size: 2.5rem;
+    color: var(--cta-purple);
+    margin-bottom: 15px;
+}
+.stat-card h3 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--text-dark);
+    line-height: 1.1;
+}
+.stat-card p {
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+/* ==================================== */
+/* NEW SECTION 2: REAL-TIME DASHBOARD */
+/* ==================================== */
+.dashboard-section {
+    padding: 80px 0;
+}
+.dashboard-card-container {
+    background-color: var(--bg-very-light);
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+.dashboard-image-placeholder {
+    background: linear-gradient(145deg, #f0f0f0 0%, #e0e0e0 100%);
+    border-radius: 10px;
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+.dashboard-image-placeholder h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    background: linear-gradient(to right, #e0b0ff, #c070ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.dashboard-list i {
+    color: #28a745; /* Green checkmark */
+    margin-right: 10px;
+}
+
+/* ==================================== */
+/* NEW SECTION 3: PRICING */
+/* ==================================== */
+.pricing-section {
+    padding: 80px 0;
+    background-color: var(--bg-very-light);
+}
+.pricing-card-custom {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    height: 100%;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s;
+}
+.pricing-card-custom:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+.pricing-card-pro {
+    border: 2px solid var(--cta-purple);
+    box-shadow: 0 10px 25px rgba(157, 80, 255, 0.1);
+}
+.most-popular-badge {
+    background-color: var(--cta-purple);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.price-text {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--text-dark);
+    line-height: 1;
+}
+.price-text small {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+.price-list i {
+    color: #28a745; /* Green checkmark */
+    margin-right: 10px;
+}
+.btn-price-main {
+    background-color: var(--cta-purple);
+    color: white;
+    border: none;
+    font-weight: 600;
+}
+.btn-price-secondary {
+    background-color: #f0f0f0;
+    color: var(--text-dark);
+    border: none;
+    font-weight: 600;
+}
+
+/* ==================================== */
+/* NEW SECTION 4: FINAL CTA & FOOTER */
+/* ==================================== */
+.final-cta-section {
+    padding: 100px;
+    background-color: var(--cta-purple);
+    margin: 50px 0;
+    border-radius: 20px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+.cta-content h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.cta-content p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+.cta-bg-icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+    font-size: 12rem;
+    color: rgba(255, 255, 255, 0.1);
+    transform: rotate(15deg) translate(30px, -20px);
+}
+.footer-social i {
+    font-size: 1.2rem;
+    margin-right: 15px;
+    color: var(--text-muted);
+    transition: color 0.3s;
+}
+.footer-social i:hover {
+    color: var(--cta-purple);
+}
+.footer-link {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    transition: color 0.3s;
+    display: block;
+    margin-bottom: 5px;
+}
+.footer-link:hover {
+    color: var(--cta-purple);
+}
+.copyright-links a {
+    color: #777;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 0.85rem;
+}
+@media only screen and (max-width: 600px) {
+    .final-cta-section {
+        padding: 55px 25px;
+    }
+    .dashboard-image-placeholder {
+        padding: 30px;
+    }   
+}
